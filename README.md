@@ -58,7 +58,6 @@ Repositório de links, documentação técnica, comunidade e recursos práticos 
 
 ## Contato
 
-**Josival Gonzaga Jr.**  
-Analista Judiciário (TI) — Divisão de Segurança Cibernética (DSC/SETIC) — TRT5  
+**Josival Gonzaga Jr.**    
 * **GitHub:** [github.com/jgonzagajr](https://github.com/jgonzagajr)
-* **LinkedIn:** [linkedin.com/in/jgonzagajr](https://www.linkedin.com/in/jgonzagajr)
+* **LinkedIn:** [https://www.linkedin.com/in/josivaljr/](https://www.linkedin.com/in/josivaljr/) 
